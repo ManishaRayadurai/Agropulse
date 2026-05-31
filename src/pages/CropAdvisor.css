@@ -1,0 +1,69 @@
+.crop-container{
+min-height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.crop-card{
+width:500px;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.crop-card h1{
+text-align:center;
+margin-bottom:20px;
+color:#2E7D32;
+}
+
+.crop-card label{
+display:block;
+margin-top:15px;
+font-weight:bold;
+}
+
+.crop-card select{
+width:100%;
+padding:12px;
+margin-top:8px;
+border-radius:10px;
+border:1px solid #ccc;
+}
+
+.crop-card button{
+width:100%;
+margin-top:20px;
+padding:14px;
+border:none;
+border-radius:10px;
+background:#2E7D32;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.crop-card button:hover{
+background:#1b5e20;
+}
+
+.result-box{
+margin-top:25px;
+padding:20px;
+background:#e8f5e9;
+border-radius:15px;
+}
+
+.result-box h2{
+color:#2E7D32;
+margin-bottom:10px;
+}
+
+.result-box pre{
+white-space:pre-wrap;
+font-size:16px;
+line-height:1.8;
+}

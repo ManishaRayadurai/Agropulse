@@ -1,0 +1,44 @@
+.weather-page{
+padding:60px 20px;
+text-align:center;
+}
+
+.weather-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.weather-card{
+width:250px;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.weather-card p{
+font-size:24px;
+color:#2E7D32;
+font-weight:bold;
+}
+
+.refresh-btn{
+margin-top:30px;
+padding:12px 30px;
+border:none;
+background:#2E7D32;
+color:white;
+border-radius:30px;
+cursor:pointer;
+}
+
+.advice-card{
+max-width:700px;
+margin:30px auto;
+padding:20px;
+background:#e8f5e9;
+border-radius:15px;
+}

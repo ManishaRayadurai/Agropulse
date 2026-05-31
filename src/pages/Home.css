@@ -1,0 +1,180 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#f4f6f8;
+  font-family:Arial, sans-serif;
+}
+
+/* Hero Section */
+
+.hero{
+  height:90vh;
+  background-image:
+  linear-gradient(
+    rgba(0,0,0,.5),
+    rgba(0,0,0,.5)
+  ),
+  url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  color:white;
+}
+
+.hero-content{
+  max-width:700px;
+}
+
+.hero h1{
+  font-size:70px;
+  margin-bottom:15px;
+}
+
+.hero h2{
+  font-size:35px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:20px;
+  line-height:1.8;
+  margin-bottom:25px;
+}
+
+.hero button{
+  padding:15px 35px;
+  border:none;
+  border-radius:30px;
+  background:#FFD54F;
+  font-size:18px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.hero button:hover{
+  background:#ffca28;
+}
+
+/* Features */
+
+.features{
+  padding:70px 20px;
+  text-align:center;
+}
+
+.features h1{
+  color:#2E7D32;
+  margin-bottom:40px;
+}
+
+.feature-container{
+  display:flex;
+  justify-content:center;
+  align-items:stretch;
+  gap:30px;
+  flex-wrap:wrap;
+  max-width:1200px;
+  margin:auto;
+}
+
+.card{
+  width:320px;
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card h2{
+  margin:20px 0 10px;
+  color:#2E7D32;
+}
+
+.card p{
+  padding:0 20px 20px;
+  line-height:1.7;
+}
+
+/* Statistics */
+
+.stats{
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  flex-wrap:wrap;
+  background:#2E7D32;
+  color:white;
+  padding:60px 20px;
+  text-align:center;
+}
+
+.stats div{
+  margin:15px;
+}
+
+.stats h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+/* About Section */
+
+.about{
+  padding:70px 20px;
+  text-align:center;
+}
+
+.about h1{
+  color:#2E7D32;
+  margin-bottom:20px;
+}
+
+.about p{
+  max-width:800px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.8;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:50px;
+  }
+
+  .hero h2{
+    font-size:28px;
+  }
+
+  .hero p{
+    font-size:18px;
+  }
+
+  .card{
+    width:100%;
+    max-width:350px;
+  }
+}
