@@ -40,8 +40,6 @@ function Home() {
 
         <div className="feature-container">
 
-          {/* Crop Advisor */}
-
           <div className="card">
 
             <img
